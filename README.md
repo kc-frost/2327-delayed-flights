@@ -23,8 +23,7 @@ An interactive Tableau dashboard analyzing U.S. flight delays and airport conges
 - Congestion and delays by region (Midwest, Northeast, South, West)
 
 ## Workbooks
-https://public.tableau.com/views/Cairo_Project4/FlightStatisticsDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-https://public.tableau.com/views/Project4_17963335128280/Heatmap1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+- https://public.tableau.com/views/Cairo_Project4/FlightStatisticsDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ## How to Open
 1. Download the `.twbx` files from this repository.
